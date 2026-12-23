@@ -1,0 +1,305 @@
+﻿FILE 1SP-TONG TOTAL 49
+P1 len=309
+  H BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Th
+  T ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc CHEMTRUE TEST 1 42.550
+P2 len=0
+  H 
+  T 
+P3 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P4 len=2243
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Test thử xét nghiệm định tí
+  T ịnh tại khoản 3 Điều 2. - Thực hiện theo đúng quy định tại Điều 5. ĐIỀU 7: GIẢI QUYẾT TRANH CHẤP, LUẬT ÁP DỤNG
+P5 len=903
+  H 1. Trong quá trình thực hiện Hợp đồng, nếu có khó khăn trở ngại phải thông báo cho nhau để cùng giải quyết trê
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P6 len=0
+  H 
+  T 
+P7 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P8 len=2243
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Test thử xét nghiệm định tí
+  T ịnh tại khoản 3 Điều 2. - Thực hiện theo đúng quy định tại Điều 5. ĐIỀU 7: GIẢI QUYẾT TRANH CHẤP, LUẬT ÁP DỤNG
+P9 len=903
+  H 1. Trong quá trình thực hiện Hợp đồng, nếu có khó khăn trở ngại phải thông báo cho nhau để cùng giải quyết trê
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P10 len=0
+  H 
+  T 
+P11 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P12 len=2243
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Test thử xét nghiệm định tí
+  T ịnh tại khoản 3 Điều 2. - Thực hiện theo đúng quy định tại Điều 5. ĐIỀU 7: GIẢI QUYẾT TRANH CHẤP, LUẬT ÁP DỤNG
+P13 len=903
+  H 1. Trong quá trình thực hiện Hợp đồng, nếu có khó khăn trở ngại phải thông báo cho nhau để cùng giải quyết trê
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P14 len=0
+  H 
+  T 
+P15 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P16 len=2243
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Test thử xét nghiệm định tí
+  T ịnh tại khoản 3 Điều 2. - Thực hiện theo đúng quy định tại Điều 5. ĐIỀU 7: GIẢI QUYẾT TRANH CHẤP, LUẬT ÁP DỤNG
+P17 len=903
+  H 1. Trong quá trình thực hiện Hợp đồng, nếu có khó khăn trở ngại phải thông báo cho nhau để cùng giải quyết trê
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P18 len=0
+  H 
+  T 
+P19 len=2176
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T kỹ thuật, thông số, hạn sử dụng 2. Kết luận của Hội đồng nghiệm thu: Đồng ý nghiệm thu và cho đưa vào sử dụng.
+P20 len=264
+  H 3. Hai bên không có ý kiến gì khác Biên bản nghiệm thu này được lập thành 04 bản, bên A giữ 02 bản, bên B giữ 
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P21 len=2176
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T kỹ thuật, thông số, hạn sử dụng 2. Kết luận của Hội đồng nghiệm thu: Đồng ý nghiệm thu và cho đưa vào sử dụng.
+P22 len=264
+  H 3. Hai bên không có ý kiến gì khác Biên bản nghiệm thu này được lập thành 04 bản, bên A giữ 02 bản, bên B giữ 
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P23 len=2176
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T kỹ thuật, thông số, hạn sử dụng 2. Kết luận của Hội đồng nghiệm thu: Đồng ý nghiệm thu và cho đưa vào sử dụng.
+P24 len=264
+  H 3. Hai bên không có ý kiến gì khác Biên bản nghiệm thu này được lập thành 04 bản, bên A giữ 02 bản, bên B giữ 
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P25 len=2176
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T kỹ thuật, thông số, hạn sử dụng 2. Kết luận của Hội đồng nghiệm thu: Đồng ý nghiệm thu và cho đưa vào sử dụng.
+P26 len=264
+  H 3. Hai bên không có ý kiến gì khác Biên bản nghiệm thu này được lập thành 04 bản, bên A giữ 02 bản, bên B giữ 
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P27 len=2466
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T c TEST 50 32.550 1.627.500 Tổng cộng 1.627.500 ĐIỀU 2. Bên A sẽ thanh toán cho bên B số tiền là 1.627.500 đồng
+P28 len=682
+  H (Bằng chữ: Một triệu sáu trăm hai mươi bảy nghìn năm trăm đồng chẵn./.). ĐIỀU 3. Điều khoản chung - Hai bên th
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P29 len=2466
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T c TEST 50 32.550 1.627.500 Tổng cộng 1.627.500 ĐIỀU 2. Bên A sẽ thanh toán cho bên B số tiền là 1.627.500 đồng
+P30 len=682
+  H (Bằng chữ: Một triệu sáu trăm hai mươi bảy nghìn năm trăm đồng chẵn./.). ĐIỀU 3. Điều khoản chung - Hai bên th
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P31 len=2466
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T c TEST 50 32.550 1.627.500 Tổng cộng 1.627.500 ĐIỀU 2. Bên A sẽ thanh toán cho bên B số tiền là 1.627.500 đồng
+P32 len=682
+  H (Bằng chữ: Một triệu sáu trăm hai mươi bảy nghìn năm trăm đồng chẵn./.). ĐIỀU 3. Điều khoản chung - Hai bên th
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P33 len=2466
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T c TEST 50 32.550 1.627.500 Tổng cộng 1.627.500 ĐIỀU 2. Bên A sẽ thanh toán cho bên B số tiền là 1.627.500 đồng
+P34 len=682
+  H (Bằng chữ: Một triệu sáu trăm hai mươi bảy nghìn năm trăm đồng chẵn./.). ĐIỀU 3. Điều khoản chung - Hai bên th
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P35 len=1238
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P36 len=0
+  H 
+  T 
+P37 len=1238
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P38 len=0
+  H 
+  T 
+P39 len=1605
+  H Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các 
+  T 026   ĐẠI DIỆN NHÀ CUNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+P40 len=0
+  H 
+  T 
+P41 len=979
+  H HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾ
+  T ợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN                           Bác sỹ: PHẠM QUANG HƯNG
+P42 len=0
+  H 
+  T 
+P43 len=1077
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P44 len=0
+  H 
+  T 
+P45 len=1077
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P46 len=0
+  H 
+  T 
+P47 len=619
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Test
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+P48 len=697
+  H / BẢNG CHÀO GIÁ                                                                                         Ngày  
+  T n vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+P49 len=0
+  H 
+  T 
+FILE 2SP-TONG TOTAL 52
+P1 len=590
+  H BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Th
+  T ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc CHEMTRUE TEST 1 42.550
+P2 len=0
+  H 
+  T 
+P3 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P4 len=2145
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Bộ kít xét nghiệm chất gây 
+  T  B có trách nhiệm đổi hàng mới cho bên A nếu trong khi sử dụng hàng gặp sự cố kỹ thuật do lỗi của nhà sản xuất
+P5 len=1303
+  H ĐIỀU 6: TRÁCH NHIỆM CỦA CÁC BÊN 1. Trách nhiệm bên A: - Thực hiện nghĩa vụ thanh toán theo quy định tại điều
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P6 len=0
+  H 
+  T 
+P7 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P8 len=2145
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Bộ kít xét nghiệm chất gây 
+  T  B có trách nhiệm đổi hàng mới cho bên A nếu trong khi sử dụng hàng gặp sự cố kỹ thuật do lỗi của nhà sản xuất
+P9 len=1303
+  H ĐIỀU 6: TRÁCH NHIỆM CỦA CÁC BÊN 1. Trách nhiệm bên A: - Thực hiện nghĩa vụ thanh toán theo quy định tại điều
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P10 len=0
+  H 
+  T 
+P11 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P12 len=2145
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Bộ kít xét nghiệm chất gây 
+  T  B có trách nhiệm đổi hàng mới cho bên A nếu trong khi sử dụng hàng gặp sự cố kỹ thuật do lỗi của nhà sản xuất
+P13 len=1303
+  H ĐIỀU 6: TRÁCH NHIỆM CỦA CÁC BÊN 1. Trách nhiệm bên A: - Thực hiện nghĩa vụ thanh toán theo quy định tại điều
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P14 len=0
+  H 
+  T 
+P15 len=2480
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-CAXNC - Căn cứ Bộ l
+  T iều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+P16 len=2145
+  H Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Bộ kít xét nghiệm chất gây 
+  T  B có trách nhiệm đổi hàng mới cho bên A nếu trong khi sử dụng hàng gặp sự cố kỹ thuật do lỗi của nhà sản xuất
+P17 len=1303
+  H ĐIỀU 6: TRÁCH NHIỆM CỦA CÁC BÊN 1. Trách nhiệm bên A: - Thực hiện nghĩa vụ thanh toán theo quy định tại điều
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P18 len=0
+  H 
+  T 
+P19 len=2005
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T T) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 100 86.100 8.610.000
+P20 len=721
+  H 2 Test thử xét nghiệm định tính K2 Synthetic Cannabinoid (Cỏ Mỹ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Ch
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P21 len=2005
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T T) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 100 86.100 8.610.000
+P22 len=721
+  H 2 Test thử xét nghiệm định tính K2 Synthetic Cannabinoid (Cỏ Mỹ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Ch
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P23 len=2005
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T T) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 100 86.100 8.610.000
+P24 len=721
+  H 2 Test thử xét nghiệm định tính K2 Synthetic Cannabinoid (Cỏ Mỹ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Ch
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P25 len=2005
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T T) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 100 86.100 8.610.000
+P26 len=721
+  H 2 Test thử xét nghiệm định tính K2 Synthetic Cannabinoid (Cỏ Mỹ) trong nước tiểu (K2) Quy cách: Hộp 50 Test Ch
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P27 len=2206
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T trong hợp đồng số 2026/HĐMBYTLC-CAXNC  như sau: STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền
+P28 len=1245
+  H 1 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P29 len=2206
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T trong hợp đồng số 2026/HĐMBYTLC-CAXNC  như sau: STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền
+P30 len=1245
+  H 1 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P31 len=2206
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T trong hợp đồng số 2026/HĐMBYTLC-CAXNC  như sau: STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền
+P32 len=1245
+  H 1 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P33 len=2206
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T trong hợp đồng số 2026/HĐMBYTLC-CAXNC  như sau: STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền
+P34 len=1245
+  H 1 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P35 len=1500
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T ó giá trị pháp lý như nhau và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B
+P36 len=23
+  H Bác sỹ: PHẠM QUANG HƯNG
+  T Bác sỹ: PHẠM QUANG HƯNG
+P37 len=0
+  H 
+  T 
+P38 len=1500
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T ó giá trị pháp lý như nhau và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B
+P39 len=23
+  H Bác sỹ: PHẠM QUANG HƯNG
+  T Bác sỹ: PHẠM QUANG HƯNG
+P40 len=0
+  H 
+  T 
+P41 len=1924
+  H Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các 
+  T 026   ĐẠI DIỆN NHÀ CUNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+P42 len=0
+  H 
+  T 
+P43 len=1215
+  H HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾ
+  T 4.150 Tổng cộng 16.194.150 Hai bên xác nhận công nợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN
+P44 len=23
+  H Bác sỹ: PHẠM QUANG HƯNG
+  T Bác sỹ: PHẠM QUANG HƯNG
+P45 len=0
+  H 
+  T 
+P46 len=1345
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P47 len=0
+  H 
+  T 
+P48 len=1345
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P49 len=0
+  H 
+  T 
+P50 len=900
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Bộ k
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+P51 len=969
+  H / BẢNG CHÀO GIÁ                                                                                         Ngày  
+  T n vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+P52 len=0
+  H 
+  T 

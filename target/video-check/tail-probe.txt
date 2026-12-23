@@ -1,0 +1,6 @@
+PAGES 51 SECTIONS 47
+P47 sec=45/47 paras=60 text=45 breaks=1 charBefore=12 secStart=62271 secEnd=63282
+P48 sec=45/47 paras=60 text=45 breaks=1 charBefore=12 secStart=62271 secEnd=63282
+P49 sec=46/47 paras=52 text=42 breaks=1 charBefore=12 secStart=63282 secEnd=64366
+P50 sec=46/47 paras=52 text=42 breaks=1 charBefore=12 secStart=63282 secEnd=64366
+P51 sec=47/47 paras=1 text=0 breaks=0 charBefore=12 secStart=64366 secEnd=64367

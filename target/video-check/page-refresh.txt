@@ -1,0 +1,6 @@
+DIALOG	NONE
+P2	adj=1	footer=[]
+P3	adj=1	footer=[]
+P4	adj=1	footer=[]
+P5	adj=1	footer=[]
+P6	adj=1	footer=[]

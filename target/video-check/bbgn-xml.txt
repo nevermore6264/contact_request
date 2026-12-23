@@ -1,0 +1,155 @@
+﻿===== 2SP-BBGN idx=55214 =====
+/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="6E08D30A" w14:textId="77777777" w:rsidR="003E5F84" w:rsidRPr="00AE7020" w:rsidRDefault="003E5F84" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="6395226A" w14:textId="77777777" w:rsidR="003E5F84" w:rsidRDefault="003E5F84" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+<w:r w:rsidRPr="00AE7020">
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+</w:p>
+<w:p w14:paraId="7B53D0A3" w14:textId="77777777" w:rsidR="00235487" w:rsidRDefault="00235487" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="59780A01" w14:textId="4DBAE3AD" w:rsidR="00235487" w:rsidRPr="00AE7020" w:rsidRDefault="00235487" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+</w:r>
+<w:r>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+<w:tab/>
+<w:t>Bác sỹ: PHẠM QUANG HƯNG</w:t>
+</w:r>
+</w:p>
+<w:p w14:paraId="6B56190B" w14:textId="77777777" w:rsidR="003E5F84" w:rsidRPr="00AE7020" w:rsidRDefault="003E5F84" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="610BA159" w14:textId="77777777" w:rsidR="003E5F84" w:rsidRPr="00AE7020" w:rsidRDefault="003E5F84" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spacing w:before="10" w:after="10" w:line="216" w:lineRule="auto"/>
+<w:rPr>
+<w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/>
+<w:b/>
+<w:szCs w:val="24"/>
+</w:rPr>
+</w:pPr>
+</w:p>
+<w:p w14:paraId="1639B1F8" w14:textId="3DBF39E4" w:rsidR="003E5F84" w:rsidRPr="00AE7020" w:rsidRDefault="002947CD" w:rsidP="003E5F84">
+<w:pPr>
+<w:tabs>
+<w:tab w:val="left" w:pos="1440"/>
+</w:tabs>
+<w:spac
+

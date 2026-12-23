@@ -1,0 +1,57 @@
+PAGES	87	SECTIONS	56
+1	3	42	Xuất xứ: Trung Quốc CHEMTRUE TEST 1 20.000
+2	1	90	1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+3	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 500 36.000 18.000.000
+4	2	90	: Một tỷ không trăm bảy mươi tám triệu năm trăm chín mươi sáu nghìn đồng chẵn./.).  Giá đã
+5	1	90	pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B      Bác sỹ: PHẠM QUANG HƯNG
+6	1	90	1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+7	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 500 36.000 18.000.000
+8	2	90	: Một tỷ không trăm bảy mươi tám triệu năm trăm chín mươi sáu nghìn đồng chẵn./.).  Giá đã
+9	1	90	pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B      Bác sỹ: PHẠM QUANG HƯNG
+10	1	90	1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+11	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 500 36.000 18.000.000
+12	2	90	: Một tỷ không trăm bảy mươi tám triệu năm trăm chín mươi sáu nghìn đồng chẵn./.).  Giá đã
+13	1	90	pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B      Bác sỹ: PHẠM QUANG HƯNG
+14	1	90	1:  NỘI DUNG HỢP ĐỒNG Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:
+15	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 500 36.000 18.000.000
+16	2	90	: Một tỷ không trăm bảy mươi tám triệu năm trăm chín mươi sáu nghìn đồng chẵn./.).  Giá đã
+17	1	90	pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B      Bác sỹ: PHẠM QUANG HƯNG
+18	1	90	năm 2026. Chi tiết như sau: STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền
+19	2	90	cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 50.000 19.999 999.950.000
+20	1	90	        ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                    Bác sỹ: PHẠM QUANG HƯNG
+21	3	90	        ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                    Bác sỹ: PHẠM QUANG HƯNG
+22	1	0	
+23	3	90	        ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                    Bác sỹ: PHẠM QUANG HƯNG
+24	1	0	
+25	3	90	        ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                    Bác sỹ: PHẠM QUANG HƯNG
+26	1	0	
+27	3	90	ản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+28	1	0	
+29	3	90	ản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+30	1	0	
+31	3	90	ản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+32	1	0	
+33	3	90	ản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+34	1	0	
+35	3	90	 từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+36	1	0	
+37	1	90	COC) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 5 56.800 284.000
+38	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 1.000 5.384 5.384.000
+39	1	90	 từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+40	1	0	
+41	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 800 16.000 12.800.000
+42	1	90	uy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 4.500 5.384 24.228.000
+43	1	90	UNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+44	1	0	
+45	1	90	COC) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 5 56.800 284.000
+46	1	90	Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 1.000 5.384 5.384.000
+47	1	90	nợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN      Bác sỹ: PHẠM QUANG HƯNG
+48	1	0	
+49	3	90	kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                   Bác sỹ: PHẠM QUANG HƯNG
+50	1	0	
+51	3	90	kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                   Bác sỹ: PHẠM QUANG HƯNG
+52	1	0	
+53	3	90	có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+54	1	0	
+55	3	90	á có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+56	1	0	

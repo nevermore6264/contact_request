@@ -1,0 +1,12 @@
+ORIG pages=50
+  p3 len=2536 head=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc l || tail=ý bán cho bên A hàng hóa cụ thể như sau:
+  p4 len=1740 head=Đơn vị tính: Đồng STT Nội dung công việc || tail= KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ
+  p5 len=1789 head=- Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ &  || tail=IỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+  p6 len=0 head= || tail=
+  p7 len=2536 head=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc l || tail=ý bán cho bên A hàng hóa cụ thể như sau:
+SPLIT pages=50
+  p3 len=2536 head=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc l || tail=ý bán cho bên A hàng hóa cụ thể như sau:
+  p4 len=1692 head=Đơn vị tính: Đồng STT Nội dung công việc || tail=thụ hưởng): HỘ KINH DOANH Y TẾ LONG CHÂU
+  p5 len=1837 head=ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO H || tail=IỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+  p6 len=0 head= || tail=
+  p7 len=2536 head=CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc l || tail=ý bán cho bên A hàng hóa cụ thể như sau:

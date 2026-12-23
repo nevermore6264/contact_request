@@ -1,0 +1,9 @@
+﻿BLANK sec=32 secStartPage=48
+BLANK secNow=32 secEndPage=49
+SPLIT END
+TOTAL 50
+P46 len=0 Hdr[] Ftr[] 
+P47 len=691 Hdr[] Ftr[] / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản 
+P48 len=0 Hdr[] Ftr[] 
+P49 len=775 Hdr[] Ftr[] / BẢNG CHÀO GIÁ                                   
+P50 len=0 Hdr[] Ftr[] 

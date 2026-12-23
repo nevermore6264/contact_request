@@ -1,0 +1,13 @@
+BEFORE pages=50
+  p3 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do
+  p4 Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tí
+  p5 - Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN
+  p6 
+AFTER pages=50
+  p3 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do
+  p4 Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tí
+  p5 ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ - 
+  p6 
+FOOT p3 adj=1 shown=[1]
+FOOT p4 adj=1 shown=[2]
+FOOT p5 adj=1 shown=[3]

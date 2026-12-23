@@ -1,0 +1,19 @@
+﻿FILE 1SP-BBGN TOTAL 1
+P1 len=1203
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+FILE 2SP-BBGN TOTAL 2
+P1 len=1500
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T ó giá trị pháp lý như nhau và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B
+P2 len=23
+  H Bác sỹ: PHẠM QUANG HƯNG
+  T Bác sỹ: PHẠM QUANG HƯNG
+FILE 1SP-BG1 TOTAL 1
+P1 len=619
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Test
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+FILE 2SP-BG1 TOTAL 1
+P1 len=900
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Bộ k
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH

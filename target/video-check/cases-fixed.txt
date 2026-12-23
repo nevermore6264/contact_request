@@ -1,0 +1,483 @@
+﻿FILE F1 TOTAL 50
+P1 len=381
+  H BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Th
+  T T) - Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc CHEMTRUE TEST 1 78.250
+P2 len=0
+  H 
+  T 
+P3 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P4 len=2185
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T oán theo quy định tại điều 3 của hợp đồng. - Cử cán bộ kiểm tra, nghiệm thu hàng hóa theo nội dung hợp đồng.
+P5 len=1110
+  H 2. Trách nhiệm của bên B: - Cung cấp hàng hóa được nêu tại điều 1 cho bên A theo thời gian quy định tại khoản 
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P6 len=0
+  H 
+  T 
+P7 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P8 len=2185
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T oán theo quy định tại điều 3 của hợp đồng. - Cử cán bộ kiểm tra, nghiệm thu hàng hóa theo nội dung hợp đồng.
+P9 len=1110
+  H 2. Trách nhiệm của bên B: - Cung cấp hàng hóa được nêu tại điều 1 cho bên A theo thời gian quy định tại khoản 
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P10 len=0
+  H 
+  T 
+P11 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P12 len=2185
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T oán theo quy định tại điều 3 của hợp đồng. - Cử cán bộ kiểm tra, nghiệm thu hàng hóa theo nội dung hợp đồng.
+P13 len=1110
+  H 2. Trách nhiệm của bên B: - Cung cấp hàng hóa được nêu tại điều 1 cho bên A theo thời gian quy định tại khoản 
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P14 len=0
+  H 
+  T 
+P15 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P16 len=2185
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T oán theo quy định tại điều 3 của hợp đồng. - Cử cán bộ kiểm tra, nghiệm thu hàng hóa theo nội dung hợp đồng.
+P17 len=1110
+  H 2. Trách nhiệm của bên B: - Cung cấp hàng hóa được nêu tại điều 1 cho bên A theo thời gian quy định tại khoản 
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P18 len=0
+  H 
+  T 
+P19 len=2028
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000 Tổng cộng 13.650.000
+P20 len=523
+  H Kiểm tra hình thức: bao bì, nhãn mác, số kiện, điều kiện bảo quản Kiểm tra số lượng: so sánh với hợp đồng Kiểm
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P21 len=2028
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000 Tổng cộng 13.650.000
+P22 len=523
+  H Kiểm tra hình thức: bao bì, nhãn mác, số kiện, điều kiện bảo quản Kiểm tra số lượng: so sánh với hợp đồng Kiểm
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P23 len=2028
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000 Tổng cộng 13.650.000
+P24 len=523
+  H Kiểm tra hình thức: bao bì, nhãn mác, số kiện, điều kiện bảo quản Kiểm tra số lượng: so sánh với hợp đồng Kiểm
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P25 len=2028
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000 Tổng cộng 13.650.000
+P26 len=523
+  H Kiểm tra hình thức: bao bì, nhãn mác, số kiện, điều kiện bảo quản Kiểm tra số lượng: so sánh với hợp đồng Kiểm
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P27 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P28 len=1074
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P29 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P30 len=1074
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P31 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P32 len=1074
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P33 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P34 len=1074
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P35 len=1327
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P36 len=0
+  H 
+  T 
+P37 len=1327
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P38 len=0
+  H 
+  T 
+P39 len=1684
+  H Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các 
+  T 026   ĐẠI DIỆN NHÀ CUNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+P40 len=0
+  H 
+  T 
+P41 len=1100
+  H HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾ
+  T ợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN                           Bác sỹ: PHẠM QUANG HƯNG
+P42 len=0
+  H 
+  T 
+P43 len=1162
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P44 len=0
+  H 
+  T 
+P45 len=1162
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P46 len=0
+  H 
+  T 
+P47 len=691
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Que 
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+P48 len=0
+  H 
+  T 
+P49 len=775
+  H / BẢNG CHÀO GIÁ                                                                                         Ngày  
+  T n vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+P50 len=0
+  H 
+  T 
+FILE F2 TOTAL 50
+P1 len=662
+  H BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Th
+  T (KET) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc CHEMTRUE TEST 1 96.100
+P2 len=0
+  H 
+  T 
+P3 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P4 len=1987
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T ểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, nghiệm thu.
+P5 len=1598
+  H - Bên A có quyền từ chối nhận hàng nếu số lượng, chất lượng, quy cách, đặc tính, thông số kỹ thuật, nơi sản xu
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P6 len=0
+  H 
+  T 
+P7 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P8 len=1987
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T ểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, nghiệm thu.
+P9 len=1598
+  H - Bên A có quyền từ chối nhận hàng nếu số lượng, chất lượng, quy cách, đặc tính, thông số kỹ thuật, nơi sản xu
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P10 len=0
+  H 
+  T 
+P11 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P12 len=1987
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T ểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, nghiệm thu.
+P13 len=1598
+  H - Bên A có quyền từ chối nhận hàng nếu số lượng, chất lượng, quy cách, đặc tính, thông số kỹ thuật, nơi sản xu
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P14 len=0
+  H 
+  T 
+P15 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P16 len=1987
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T ểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, nghiệm thu.
+P17 len=1598
+  H - Bên A có quyền từ chối nhận hàng nếu số lượng, chất lượng, quy cách, đặc tính, thông số kỹ thuật, nơi sản xu
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P18 len=0
+  H 
+  T 
+P19 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P20 len=829
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P21 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P22 len=829
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P23 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P24 len=829
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P25 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P26 len=829
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P27 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P28 len=1364
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P29 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P30 len=1364
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P31 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P32 len=1364
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P33 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P34 len=1364
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P35 len=1205
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300 86.100 25.830.000 Tổng cộng 39.480.000
+P36 len=406
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu như trong của hợp đồng này
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P37 len=1205
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300 86.100 25.830.000 Tổng cộng 39.480.000
+P38 len=406
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu như trong của hợp đồng này
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P39 len=1422
+  H Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các 
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300 86.100 25.830.000 Tổng cộng 39.480.000
+P40 len=556
+  H 6. Lũy kế thanh toán khối lượng hoàn thành đến cuối kỳ trước: 0 đồng - Thanh toán tạm ứng: 0 đồng  - Thanh toá
+  T 026   ĐẠI DIỆN NHÀ CUNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+P41 len=1251
+  H HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾ
+  T  cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300 86.100 25.830.000 Tổng cộng 39.480.000
+P42 len=133
+  H Hai bên xác nhận công nợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN                           
+  T ợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN                           Bác sỹ: PHẠM QUANG HƯNG
+P43 len=1050
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T A) - Ketamine (KET) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300
+P44 len=378
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu  Hàng hóa đảm bảo hoạt độn
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P45 len=1050
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T A) - Ketamine (KET) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 300
+P46 len=378
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu  Hàng hóa đảm bảo hoạt độn
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P47 len=972
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Que 
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+P48 len=0
+  H 
+  T 
+P49 len=1047
+  H / BẢNG CHÀO GIÁ                                                                                         Ngày  
+  T n vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+P50 len=0
+  H 
+  T 
+FILE F3 TOTAL 60
+P1 len=832
+  H BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Th
+  T  loại: MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ FASTEP TEST 1 89.800
+P2 len=0
+  H 
+  T 
+P3 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P4 len=1731
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T hanh toán: tiền mặt / chuyển khoản - Chuyển khoản vào tài khoản: + Tên tài khoản: HỘ KINH DOANH Y TẾ LONG CHÂU
+P5 len=2026
+  H + Tài khoản thanh toán: 468 56789 468 tại Ngân hàng TMCP Tiên Phong (TPBank)    – Chi nhánh Hoàn Kiếm - Hà Nộ
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P6 len=0
+  H 
+  T 
+P7 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P8 len=1731
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T hanh toán: tiền mặt / chuyển khoản - Chuyển khoản vào tài khoản: + Tên tài khoản: HỘ KINH DOANH Y TẾ LONG CHÂU
+P9 len=2026
+  H + Tài khoản thanh toán: 468 56789 468 tại Ngân hàng TMCP Tiên Phong (TPBank)    – Chi nhánh Hoàn Kiếm - Hà Nộ
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P10 len=0
+  H 
+  T 
+P11 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P12 len=1731
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T hanh toán: tiền mặt / chuyển khoản - Chuyển khoản vào tài khoản: + Tên tài khoản: HỘ KINH DOANH Y TẾ LONG CHÂU
+P13 len=2026
+  H + Tài khoản thanh toán: 468 56789 468 tại Ngân hàng TMCP Tiên Phong (TPBank)    – Chi nhánh Hoàn Kiếm - Hà Nộ
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P14 len=0
+  H 
+  T 
+P15 len=2440
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-VHUPBN - Căn cứ Bộ 
+  T oanh Y Tế Long Châu) Hai bên cùng tiến hành ký kết hợp đồng với các điều khoản sau: ĐIỀU 1:  NỘI DUNG HỢP ĐỒNG
+P16 len=1731
+  H Bên A đặt mua và bên B đồng ý bán cho bên A hàng hóa cụ thể như sau:  Đơn vị tính: Đồng STT Nội dung công việc
+  T hanh toán: tiền mặt / chuyển khoản - Chuyển khoản vào tài khoản: + Tên tài khoản: HỘ KINH DOANH Y TẾ LONG CHÂU
+P17 len=2026
+  H + Tài khoản thanh toán: 468 56789 468 tại Ngân hàng TMCP Tiên Phong (TPBank)    – Chi nhánh Hoàn Kiếm - Hà Nộ
+  T 02 bản có giá trị pháp lý như nhau.             ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+P18 len=0
+  H 
+  T 
+P19 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P20 len=1005
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P21 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P22 len=1005
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P23 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P24 len=1005
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P25 len=2007
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN G
+  T  Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 200 68.250 13.650.000
+P26 len=1005
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T                    ĐẠI DIỆN BÊN A           ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+P27 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P28 len=925
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nh toán cho bên B số tiền là 54.810.000 đồng  (Bằng chữ: Năm mươi bốn triệu tám trăm mười nghìn đồng chẵn./.).
+P29 len=610
+  H ĐIỀU 3. Điều khoản chung - Hai bên thống nhất thanh lý hợp đồng số 2026/HĐMBYTLC-VHUPBN, ngày.…….tháng……..năm 
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P30 len=0
+  H 
+  T 
+P31 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P32 len=925
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nh toán cho bên B số tiền là 54.810.000 đồng  (Bằng chữ: Năm mươi bốn triệu tám trăm mười nghìn đồng chẵn./.).
+P33 len=610
+  H ĐIỀU 3. Điều khoản chung - Hai bên thống nhất thanh lý hợp đồng số 2026/HĐMBYTLC-VHUPBN, ngày.…….tháng……..năm 
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P34 len=0
+  H 
+  T 
+P35 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P36 len=925
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nh toán cho bên B số tiền là 54.810.000 đồng  (Bằng chữ: Năm mươi bốn triệu tám trăm mười nghìn đồng chẵn./.).
+P37 len=610
+  H ĐIỀU 3. Điều khoản chung - Hai bên thống nhất thanh lý hợp đồng số 2026/HĐMBYTLC-VHUPBN, ngày.…….tháng……..năm 
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P38 len=0
+  H 
+  T 
+P39 len=2193
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG 
+  T ã giao hàng đúng tiêu chuẩn, chất lượng, giá cả được quy định trong hợp đồng số 2026/HĐMBYTLC-VHUPBN  như sau:
+P40 len=925
+  H STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MO
+  T nh toán cho bên B số tiền là 54.810.000 đồng  (Bằng chữ: Năm mươi bốn triệu tám trăm mười nghìn đồng chẵn./.).
+P41 len=610
+  H ĐIỀU 3. Điều khoản chung - Hai bên thống nhất thanh lý hợp đồng số 2026/HĐMBYTLC-VHUPBN, ngày.…….tháng……..năm 
+  T nhau, bên A giữ 02 bản, bên B giữ 02 bản./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+P42 len=0
+  H 
+  T 
+P43 len=1381
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300 79.800 23.940.000 Tổng cộng 54.810.000
+P44 len=406
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu như trong của hợp đồng này
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P45 len=1360
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T  MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300 79.800 23.940.000
+P46 len=427
+  H Tổng cộng 54.810.000 Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu như t
+  T au và có hiệu lực kể từ ngày ký.                         ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+P47 len=1594
+  H Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các 
+  T MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300 79.800 23.940.000 Tổng cộng 54.810.000
+P48 len=552
+  H 6. Lũy kế thanh toán khối lượng hoàn thành đến cuối kỳ trước: 0 đồng - Thanh toán tạm ứng: 0 đồng  - Thanh toá
+  T 026   ĐẠI DIỆN NHÀ CUNG CẤP ĐẠI DIỆN ĐƠN VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+P49 len=1406
+  H HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾ
+  T  MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300 79.800 23.940.000
+P50 len=154
+  H Tổng cộng 54.810.000 Hai bên xác nhận công nợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN      
+  T ợ trên là đúng./.          XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN                           Bác sỹ: PHẠM QUANG HƯNG
+P51 len=1208
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T /KET,  chủng loại: MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300
+P52 len=378
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu  Hàng hóa đảm bảo hoạt độn
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P53 len=1208
+  H CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN
+  T /KET,  chủng loại: MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y tế,  25 test/Hộp, HSX: Assure Tech – Mỹ TEST 300
+P54 len=378
+  H Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụng, đúng tên, ký mã hiệu  Hàng hóa đảm bảo hoạt độn
+  T au và có hiệu lực kể từ ngày ký. ĐẠI DIỆN BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+P55 len=349
+  H / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Que 
+  T T) - Thuốc lắc (MDMA) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST CHEMTRUE 1 73.250
+P56 len=280
+  H 2 Bộ kít xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1)  - Morphine (MOP) - C
+  T (KET) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST CHEMTRUE 1 91.100
+P57 len=511
+  H 3 Que thử xét nghiệm định tính MET/THC/MDMA/MOP/KET,  chủng loại: MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y t
+  T vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+P58 len=0
+  H 
+  T 
+P59 len=733
+  H / BẢNG CHÀO GIÁ                                                                                         Ngày  
+  T Ketamine (KET) - Cocaine (COC) Quy cách: Hộp 25 Test  Chemtron Biotech – Mỹ  Xuất xứ: Trung Quốc TEST 1 86.100
+P60 len=476
+  H 3 Que thử xét nghiệm định tính MET/THC/MDMA/MOP/KET,  chủng loại: MD-U55-MET/THC/MDMA/MOP/KET,  dùng trong y t
+  T n vị mua hang Báo giá có giá trị trong vòng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG

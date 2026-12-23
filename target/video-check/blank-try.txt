@@ -1,0 +1,16 @@
+﻿CASE2 BEFORE 55
+CASE2 AFTER delete secs 32 was 33 pages 54
+P34 len=60 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA trong 
+P35 len=60 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh ph
+P36 len=60 Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụn
+P37 len=60 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh ph
+P38 len=60 Hai Bên xác nhận: Hàng hoá đảm bảo mới 100%, chưa qua sử dụn
+P39 len=0 
+P40 len=60 Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ
+CASE1 BEFORE 49
+CASE1 AFTER pagebreak 50
+P46 len=0 
+P47 len=60 / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn v
+P48 len=0 
+P49 len=60 / BẢNG CHÀO GIÁ                                             
+P50 len=0 

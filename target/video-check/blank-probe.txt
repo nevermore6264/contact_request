@@ -1,0 +1,12 @@
+﻿TOTAL 49 stats 49 sections 33
+P45 sec=29 secStart=52573 sel=52573 secEnd=53682
+P46 sec=30 secStart=53682 sel=53682 secEnd=53683
+P47 sec=31 secStart=53683 sel=53683 secEnd=54328
+P48 sec=32 secStart=54328 sel=54328 secEnd=55035
+P49 sec=33 secStart=55035 sel=55035 secEnd=55036
+AFTER 50
+P46 len=0 
+P47 len=619 / BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thư
+P48 len=0 
+P49 len=697 / BẢNG CHÀO GIÁ                                                       
+P50 len=0 

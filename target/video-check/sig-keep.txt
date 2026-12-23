@@ -1,0 +1,11 @@
+﻿PARAS 103
+P9 page=1 keep=0 text=I. Đại diện Bên A (Bên mua):
+P23 page=1 keep=0 text=II. Đại diện Bên B (Bên bán):
+P27 page=1 keep=0 text=PHẠM QUANG HƯNG
+P89 page=1 keep=0 text=ĐẠI DIỆN BÊN AĐẠI DIỆN BÊN B
+P98 page=2 keep=0 text=Bác sỹ: PHẠM QUANG HƯNG
+CHAIN start=26 end=27 blanks=0
+CHAIN start=89 end=98 blanks=8
+AFTER 2
+P1 len=1446 bản, mỗi Bên giữ 01 bản, các bản có giá trị pháp lý như nhau và có hiệu lực kể từ ngày ký.
+P2 len=53 ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG

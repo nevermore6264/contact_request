@@ -1,0 +1,33 @@
+SECTIONS	32
+1	1	674	1-1	 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc CHEMTRUE TEST 1 15.000
+2	1	0	2-2	
+3	3	1789	3-5	        ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+4	1	0	6-6	
+5	3	1789	7-9	        ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+6	1	0	10-10	
+7	3	1789	11-13	        ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+8	1	0	14-14	
+9	3	1789	15-17	        ĐẠI DIỆN BÊN A   ĐẠI DIỆN BÊN B        Bác sỹ: PHẠM QUANG HƯNG
+10	1	0	18-18	
+11	2	823	19-20	    ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+12	2	823	21-22	    ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+13	2	823	23-24	    ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+14	2	823	25-26	    ĐẠI DIỆN BÊN B                             Bác sỹ: PHẠM QUANG HƯNG
+15	2	1166	27-28	./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+16	2	1166	29-30	./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+17	2	1166	31-32	./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+18	2	1166	33-34	./. ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B              Bác sỹ: PHẠM QUANG HƯNG
+19	2	293	35-36	                 ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+20	2	293	37-38	                 ĐẠI DIỆN BÊN A ĐẠI DIỆN BÊN B Bác sỹ: PHẠM QUANG HƯNG
+21	1	2004	39-39	 VỊ SỬ DỤNG NGÂN SÁCH        HÀNG HÓA, DỊCH VỤ Bác sỹ: PHẠM QUANG HƯNG
+22	1	0	40-40	
+23	1	1399	41-41	      XÁC NHẬN BÊN MUA XÁC NHẬN BÊN BÁN        Bác sỹ: PHẠM QUANG HƯNG
+24	1	0	42-42	
+25	1	1469	43-43	N BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+26	1	0	44-44	
+27	1	1469	45-45	N BÊN A     ĐẠI DIỆN BÊN B                     Bác sỹ: PHẠM QUANG HƯNG
+28	1	0	46-46	
+29	1	983	47-47	g 90 ngày kể từ ngày báo giá                           NGUYỄN ĐỨC MẠNH
+30	1	0	48-48	
+31	1	1071	49-49	òng 90 ngày kể từ ngày báo giá               Bác sỹ: NGUYỄN THANH TÙNG
+32	1	0	50-50	

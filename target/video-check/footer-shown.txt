@@ -1,0 +1,7 @@
+DOC	read-footer.docx	PAGES	50
+P1	phys=1	adj=1	sec=1	inhf=1	fields=0	shown=[]	result=[]
+P2	phys=2	adj=2	sec=2	inhf=1	fields=0	shown=[]	result=[]
+P3	phys=3	adj=1	sec=3	inhf=1	fields=1	shown=[1]	result=[1]
+P4	phys=4	adj=2	sec=3	inhf=1	fields=1	shown=[1]	result=[1]
+P5	phys=5	adj=3	sec=3	inhf=1	fields=1	shown=[1]	result=[1]
+P6	phys=6	adj=4	sec=4	inhf=1	fields=0	shown=[]	result=[]

@@ -1,0 +1,57 @@
+1	1	1	[]	BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng                         TT Mô tả sản phẩm Thương Hiệu ĐVT SL  Đơn giá 1 Que thử xét nghiệm định tính MET(MAMP)-THC
+2	2	2	[]	
+3	1	3	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH - Căn cứ Bộ luật Dân sự số 91/2015/QH13 của Nước CHXHCN Việt Nam 
+4	2	3	[1]	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước tiểu (5.1) - Morphine/ Heroin 
+5	3	3	[1]	- Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN KIM HƯNG hai bên tiến hành kiểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, n
+6	4	4	[]	
+7	1	5	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH - Căn cứ Bộ luật Dân sự số 91/2015/QH13 của Nước CHXHCN Việt Nam 
+8	2	5	[1]	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước tiểu (5.1) - Morphine/ Heroin 
+9	3	5	[1]	- Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN KIM HƯNG hai bên tiến hành kiểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, n
+10	4	6	[]	
+11	1	7	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH - Căn cứ Bộ luật Dân sự số 91/2015/QH13 của Nước CHXHCN Việt Nam 
+12	2	7	[1]	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước tiểu (5.1) - Morphine/ Heroin 
+13	3	7	[1]	- Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN KIM HƯNG hai bên tiến hành kiểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, n
+14	4	8	[]	
+15	1	9	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒNG  Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH - Căn cứ Bộ luật Dân sự số 91/2015/QH13 của Nước CHXHCN Việt Nam 
+16	2	9	[1]	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá Thành tiền 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước tiểu (5.1) - Morphine/ Heroin 
+17	3	9	[1]	- Khi hàng về đến CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN KIM HƯNG hai bên tiến hành kiểm tra quy cách, đặc tính, thông số kỹ thuật, nơi sản xuất,….. Sau đó, hai bên tiến hành bàn giao, n
+18	4	10	[]	
+19	1	11	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN GIAO Căn cứ hợp đồng mua bán số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH 
+20	2	11	[1]	2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1) - Morphine (MOP) - Cần sa (THC) - Ma túy đá (MET) - Thuốc lắc (MDMA) - Ketamine (KET) - Coc
+21	1	12	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN GIAO Căn cứ hợp đồng mua bán số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH 
+22	2	12	[1]	2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1) - Morphine (MOP) - Cần sa (THC) - Ma túy đá (MET) - Thuốc lắc (MDMA) - Ketamine (KET) - Coc
+23	1	13	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN GIAO Căn cứ hợp đồng mua bán số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH 
+24	2	13	[1]	2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1) - Morphine (MOP) - Cần sa (THC) - Ma túy đá (MET) - Thuốc lắc (MDMA) - Ketamine (KET) - Coc
+25	1	14	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN NGHIỆM THU - BÀN GIAO Căn cứ hợp đồng mua bán số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH 
+26	2	14	[1]	2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDMA-KET-COC trong nước tiểu (6.1) - Morphine (MOP) - Cần sa (THC) - Ma túy đá (MET) - Thuốc lắc (MDMA) - Ketamine (KET) - Coc
+27	1	15	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG           - Căn cứ Bộ luật dân sự số 91/2015/QH13 được Quốc Hội nước C
+28	2	15	[1]	- Thuốc lắc (MDMA) - Ketamine (KET) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 200 1.000 200.000 2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDM
+29	1	16	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG           - Căn cứ Bộ luật dân sự số 91/2015/QH13 được Quốc Hội nước C
+30	2	16	[1]	- Thuốc lắc (MDMA) - Ketamine (KET) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 200 1.000 200.000 2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDM
+31	1	17	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG           - Căn cứ Bộ luật dân sự số 91/2015/QH13 được Quốc Hội nước C
+32	2	17	[1]	- Thuốc lắc (MDMA) - Ketamine (KET) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 200 1.000 200.000 2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDM
+33	1	18	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------000-------- BIÊN BẢN THANH LÝ HỢP ĐỒNG           - Căn cứ Bộ luật dân sự số 91/2015/QH13 được Quốc Hội nước C
+34	2	18	[1]	- Thuốc lắc (MDMA) - Ketamine (KET) Quy cách: Hộp 25 Test Chemtron Biotech – Mỹ Xuất xứ: Trung Quốc TEST 200 1.000 200.000 2 Bộ kit xét nghiệm chất gây nghiện MOR-MET(MAMP)-THC-MDM
+35	1	19	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN HÀNG HÓA Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH       Hôm nay vào 
+36	2	19	[1]	Hàng hóa đảm bảo hoạt động tốt, không có lỗi kỹ thuật trong quá trình hướng dẫn sử dụng. Biên bản bàn giao được lập thành 02 bản, mỗi Bên giữ 01 bản, các bản có giá trị pháp lý như
+37	3	20	[]	
+38	1	21	[1]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN HÀNG HÓA Số: 2026/HĐMBYTLC-2026/HDMBYTLC-CTYDTPTKH       Hôm nay vào 
+39	2	21	[1]	Hàng hóa đảm bảo hoạt động tốt, không có lỗi kỹ thuật trong quá trình hướng dẫn sử dụng. Biên bản bàn giao được lập thành 02 bản, mỗi Bên giữ 01 bản, các bản có giá trị pháp lý như
+40	3	22	[]	
+41	1	23	[1]	Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢNG CÔNG VIỆC HOÀN THÀNH(Áp dụng với các khoản chi thường xuyên, chi sự nghiệp có tính chất thường xuyên, chi c
+42	2	23	[1]	Bác sỹ: PHẠM QUANG HƯNG
+43	3	24	[]	
+44	1	25	[1]	HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc BIÊN BẢN ĐỐI CHIẾU CÔNG NỢ (cung ứng que test nhanh ma túy của CÔNG TY TNHH ĐẦU TƯ & PH
+45	2	25	[1]	Bác sỹ: PHẠM QUANG HƯNG
+46	3	26	[]	
+47	1	27	[]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN HÀNG HÓA         Hôm nay vào hồi: 14 giờ, ngày …. tháng …. năm 2026, 
+48	2	27	[]	Bác sỹ: PHẠM QUANG HƯNG
+49	3	28	[]	
+50	1	29	[]	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------------------------- BIÊN BẢN GIAO NHẬN HÀNG HÓA         Hôm nay vào hồi: 14 giờ, ngày …. tháng …. năm 2026, 
+51	2	29	[]	Bác sỹ: PHẠM QUANG HƯNG
+52	3	30	[]	
+53	1	31	[]	/ BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thương hiệu / xuất xứ SL Đơn giáVNĐ 1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước tiểu (5
+54	2	31	[]	NGUYỄN ĐỨC MẠNH
+55	1	32	[]	/ BẢNG CHÀO GIÁ                                                                                         Ngày        /        /       Kính Gửi :  CÔNG TY TNHH ĐẦU TƯ & PHÁT TRIỂN KI
+56	2	32	[]	Bác sỹ: NGUYỄN THANH TÙNG
+57	3	33	[]	

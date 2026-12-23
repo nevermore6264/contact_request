@@ -1,0 +1,51 @@
+TOTAL 50
+1	674	BẢN CHÀO GIÁ Ngày     tháng     năm 2026 Kính gửi: Quý khách hàng     
+2	0	
+3	2536	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒN
+4	1696	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá 
+5	1835	ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ - Khi hàng về đến CÔNG
+6	0	
+7	2536	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒN
+8	1696	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá 
+9	1835	ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ - Khi hàng về đến CÔNG
+10	0	
+11	2536	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒN
+12	1696	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá 
+13	1835	ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ - Khi hàng về đến CÔNG
+14	0	
+15	2536	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc HỢP ĐỒN
+16	1696	Đơn vị tính: Đồng STT Nội dung công việc Đơn vị tính Số lượng Đơn giá 
+17	1835	ĐIỀU 4: KIÊM TRA, NGHIỆM THU, BÀN GIAO HÀNG HOÁ - Khi hàng về đến CÔNG
+18	0	
+19	1815	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+20	1069	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+21	1815	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+22	1069	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+23	1815	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+24	1069	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+25	1815	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+26	1069	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+27	2376	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+28	1308	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+29	2376	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+30	1308	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+31	2376	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+32	1308	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+33	2376	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+34	1308	1 Que thử xét nghiệm định tính MET(MAMP)-THC-MOR-MDMA-KET trong nước t
+35	1378	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+36	293	Hàng hóa đảm bảo hoạt động tốt, không có lỗi kỹ thuật trong quá trình 
+37	1378	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+38	293	Hàng hóa đảm bảo hoạt động tốt, không có lỗi kỹ thuật trong quá trình 
+39	2016	Mẫu số 08aMã hiệu: ………….....Số: ………… BẢNG XÁC ĐỊNH GIÁ TRỊ KHỐI LƯỢN
+40	0	
+41	1391	HỘ KINH DOANH Y TẾ LONG CHÂU CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc l
+42	0	
+43	1463	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+44	0	
+45	1463	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------
+46	0	
+47	984	/ BẢNG BÁO GIÁ Kính gửi: Quý khách hàng ! STT Sản phẩm Đơn vị tính Thư
+48	0	
+49	1073	/ BẢNG CHÀO GIÁ                                                       
+50	0	

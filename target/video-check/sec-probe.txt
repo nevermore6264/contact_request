@@ -1,0 +1,7 @@
+PAGES 74 SECTIONS 57
+P3 phys=3 sec=2 secPage=3 fields=1 foot=[1] start=1238 end=3805
+P4 phys=4 sec=3 secPage=4 fields=0 foot=[2] start=3805 end=4988
+P5 phys=5 sec=4 secPage=5 fields=0 foot=[3] start=4988 end=7832
+P6 phys=6 sec=4 secPage=5 fields=0 foot=[3] start=4988 end=7832
+P7 phys=7 sec=5 secPage=7 fields=0 foot=[4] start=7832 end=7939
+P8 phys=8 sec=6 secPage=8 fields=0 foot=[] start=7939 end=7940

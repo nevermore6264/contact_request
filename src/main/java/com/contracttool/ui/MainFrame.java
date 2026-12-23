@@ -18,6 +18,7 @@ import com.contracttool.util.NumberUtil;
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;
+import java.awt.Cursor;
 import java.awt.Container;
 import java.awt.Dimension;
 import java.awt.FlowLayout;
@@ -63,6 +64,7 @@ import javax.swing.DefaultCellEditor;
 import javax.swing.InputMap;
 import javax.swing.JButton;
 import javax.swing.JCheckBox;
+import javax.swing.JColorChooser;
 import javax.swing.JComponent;
 import javax.swing.JDialog;
 import javax.swing.JFileChooser;
@@ -80,7 +82,11 @@ import javax.swing.JTextField;
 import javax.swing.JToggleButton;
 import javax.swing.JViewport;
 import javax.swing.KeyStroke;
+import java.awt.datatransfer.StringSelection;
+import java.awt.datatransfer.Transferable;
+import javax.swing.DropMode;
 import javax.swing.SwingConstants;
+import javax.swing.TransferHandler;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 import javax.swing.event.ChangeEvent;
@@ -102,7 +108,7 @@ import javax.swing.text.DocumentFilter;
 
 public class MainFrame
 extends JFrame {
-    private static final int ROW_COUNT = 30;
+    private static final int ROW_COUNT = 50;
     private static final int DEFAULT_PRODUCT_COUNT = 18;
     private static final int MIN_ROW_HEIGHT = 36;
     /** Mẫu số thành tiền phải nhìn đủ (kèm padding), không cần kéo ngang. */
@@ -136,8 +142,11 @@ extends JFrame {
     private Path inputFolder;
     private Path outputFolder;
     private boolean southPrices = true;
+    /** Giá của miền đang không hiện trên bảng, cùng thứ tự dòng với bảng. */
+    private final int[] hiddenPrices = new int[ROW_COUNT];
     private boolean syncingContractNo;
     private boolean syncingDetail;
+    private boolean movingRow;
     private boolean syncingTemplates;
     private boolean hidingZeroQtyProducts;
     private JButton btnToggleZeroProducts;
@@ -220,6 +229,7 @@ extends JFrame {
                 this.tableModel.setValueAt("0", i, 4);
                 this.tableModel.setValueAt("0", i, 5);
             }
+            this.hiddenPrices[i] = i < DEFAULT_NORTH.length ? DEFAULT_NORTH[i] : 0;
             ++i;
         }
     }
@@ -282,8 +292,22 @@ extends JFrame {
         top.add((Component)totalPanel, "East");
         btnIn.addActionListener(e -> this.chooseFolder(true));
         btnOut.addActionListener(e -> this.chooseFolder(false));
-        btnDone.addActionListener(e -> this.completeAll());
+        btnDone.addActionListener(e -> this.completeAll((JButton)e.getSource()));
         return top;
+    }
+
+    private JButton moveButton(String glyph, String tip, int direction) {
+        JButton b = UiTheme.actionButton(glyph);
+        b.setFont(UiTheme.FONT_BOLD.deriveFont(14.0f));
+        b.setMargin(new Insets(0, 0, 0, 0));
+        Dimension size = new Dimension(34, 28);
+        b.setPreferredSize(size);
+        b.setMinimumSize(size);
+        b.setMaximumSize(size);
+        b.setToolTipText(tip);
+        b.setAlignmentX(0.5f);
+        b.addActionListener(e -> this.moveSelectedRow(direction));
+        return b;
     }
 
     private JButton bigAction(String text) {
@@ -355,9 +379,22 @@ extends JFrame {
         saveZone.add(btnBrandColor);
         midRight.add((Component)saveZone, "South");
         midRight.setPreferredSize(new Dimension(270, 0));
+        JButton btnUp = this.moveButton("\u25b2", "\u0110\u01b0a d\u00f2ng \u0111ang ch\u1ecdn l\u00ean", -1);
+        JButton btnDown = this.moveButton("\u25bc", "\u0110\u01b0a d\u00f2ng \u0111ang ch\u1ecdn xu\u1ed1ng", 1);
+        JPanel moveRail = new JPanel();
+        moveRail.setOpaque(false);
+        moveRail.setLayout(new BoxLayout(moveRail, 1));
+        moveRail.add(btnUp);
+        moveRail.add(Box.createVerticalStrut(4));
+        moveRail.add(btnDown);
+        moveRail.add(Box.createVerticalGlue());
+        JPanel tableWrap = new JPanel(new BorderLayout(4, 0));
+        tableWrap.setOpaque(false);
+        tableWrap.add((Component)moveRail, "West");
+        tableWrap.add((Component)this.tableScroll, "Center");
         JPanel mid = new JPanel(new BorderLayout(8, 0));
         mid.setOpaque(false);
-        mid.add((Component)this.tableScroll, "Center");
+        mid.add((Component)tableWrap, "Center");
         mid.add((Component)midRight, "East");
         center.add((Component)mid, "Center");
         center.add((Component)this.buildCustomerPanel(), "East");
@@ -422,6 +459,7 @@ extends JFrame {
         cols.getColumn(3).setCellEditor(new UppercaseCellEditor());
         cols.getColumn(4).setCellEditor(new AmountCellEditor());
         cols.getColumn(5).setCellEditor(new AmountCellEditor());
+        this.installRowReorder();
         cols.addColumnModelListener(new TableColumnModelListener(){
 
             @Override
@@ -604,7 +642,7 @@ extends JFrame {
         JDialog dialog = new JDialog(this, "C\u00c0I \u0110\u1eb6T M\u00c0U THEO H\u00c3NG", true);
         dialog.setLayout(new BorderLayout(10, 10));
         dialog.getContentPane().setBackground(UiTheme.BG);
-        JLabel hint = new JLabel("<html>Ch\u1ecdn m\u00e0u ch\u1eef c\u1ed9t M\u00c3 CODE.<br/><b>H\u00e3ng</b> (FASTEP) n\u1eb1m d\u00f2ng 2. <b>T\u00ean n\u01b0\u1edbc</b> (VI\u1ec6T NAM) gi\u1eef m\u1ed9t d\u00f2ng, v\u1eabn \u0111\u1ed5i m\u00e0u \u0111\u01b0\u1ee3c \u2014 th\u00eam \u0111\u00fang c\u1ea3 d\u1ea5u c\u00e1ch.</html>");
+        JLabel hint = new JLabel("<html>B\u1ea5m <b>B\u1ea2NG M\u00c0U</b> \u0111\u1ec3 ch\u1ecdn m\u00e0u ch\u1eef c\u1ed9t M\u00c3 CODE.<br/><b>H\u00e3ng</b> (FASTEP) n\u1eb1m d\u00f2ng 2. <b>T\u00ean n\u01b0\u1edbc</b> (VI\u1ec6T NAM) gi\u1eef m\u1ed9t d\u00f2ng, v\u1eabn \u0111\u1ed5i m\u00e0u \u0111\u01b0\u1ee3c \u2014 th\u00eam \u0111\u00fang c\u1ea3 d\u1ea5u c\u00e1ch.</html>");
         hint.setBorder(BorderFactory.createEmptyBorder(12, 14, 4, 14));
         hint.setFont(UiTheme.FONT);
         Path colorPath = this.brandColors.path().toAbsolutePath();
@@ -723,7 +761,7 @@ extends JFrame {
         row.setOpaque(true);
         row.setBackground(Color.WHITE);
         row.setBorder(BorderFactory.createCompoundBorder(BorderFactory.createLineBorder(UiTheme.BORDER), BorderFactory.createEmptyBorder(10, 12, 10, 12)));
-        row.setMaximumSize(new Dimension(Integer.MAX_VALUE, 88));
+        row.setMaximumSize(new Dimension(Integer.MAX_VALUE, 64));
         JLabel name = new JLabel(brand);
         name.setFont(UiTheme.FONT_BOLD.deriveFont(16.0f));
         name.setForeground(current);
@@ -732,6 +770,31 @@ extends JFrame {
         swatch.setOpaque(true);
         swatch.setBackground(current);
         swatch.setBorder(BorderFactory.createLineBorder(new Color(3359061)));
+        swatch.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+        swatch.setToolTipText("B\u1ea5m \u0111\u1ec3 m\u1edf b\u1ea3ng m\u00e0u");
+        JButton btnPalette = UiTheme.actionButton("B\u1ea2NG M\u00c0U");
+        btnPalette.setFont(UiTheme.FONT_BOLD.deriveFont(12.0f));
+        btnPalette.setMargin(new Insets(4, 10, 4, 10));
+        btnPalette.setToolTipText("M\u1edf b\u1ea3ng m\u00e0u \u0111\u1ec3 ch\u1ecdn m\u00e0u cho " + brand);
+        Runnable pick = () -> {
+            MainFrame.useVietnameseColorChooser();
+            Color chosen = JColorChooser.showDialog(row, "Ch\u1ecdn m\u00e0u \u2014 " + brand, swatch.getBackground());
+            if (chosen == null) {
+                return;
+            }
+            this.brandColors.setColor(brand, chosen);
+            name.setForeground(chosen);
+            swatch.setBackground(chosen);
+            this.table.repaint();
+        };
+        btnPalette.addActionListener(e -> pick.run());
+        swatch.addMouseListener(new MouseAdapter(){
+
+            @Override
+            public void mouseClicked(MouseEvent e) {
+                pick.run();
+            }
+        });
         JButton btnDelete = UiTheme.actionButton("X\u00d3A", UiTheme.NAM_RED);
         btnDelete.setFont(UiTheme.FONT_BOLD.deriveFont(12.0f));
         btnDelete.setMargin(new Insets(4, 10, 4, 10));
@@ -740,48 +803,24 @@ extends JFrame {
         JPanel right = new JPanel(new FlowLayout(2, 8, 0));
         right.setOpaque(false);
         right.add(swatch);
+        right.add(btnPalette);
         right.add(btnDelete);
-        JPanel head = new JPanel(new BorderLayout(8, 0));
-        head.setOpaque(false);
-        head.add((Component)name, "West");
-        head.add((Component)right, "East");
-        JPanel palette = new JPanel(new FlowLayout(0, 4, 2));
-        palette.setOpaque(false);
-        Color[] colorArray = BrandColorStore.THEME_SWATCHES;
-        int n = BrandColorStore.THEME_SWATCHES.length;
-        int n2 = 0;
-        while (n2 < n) {
-            Color c = colorArray[n2];
-            JButton chip = this.makeColorChip(c, () -> {
-                this.brandColors.setColor(brand, c);
-                name.setForeground(c);
-                swatch.setBackground(c);
-                this.table.repaint();
-            });
-            palette.add(chip);
-            ++n2;
-        }
-        row.add((Component)head, "North");
-        row.add((Component)palette, "Center");
+        row.add((Component)right, "East");
+        row.add((Component)name, "West");
         return row;
     }
 
-    private JButton makeColorChip(Color color, Runnable onPick) {
-        JButton chip = new JButton(){
-
-            @Override
-            public Dimension getPreferredSize() {
-                return new Dimension(26, 26);
-            }
-        };
-        chip.setOpaque(true);
-        chip.setBackground(color);
-        chip.setBorder(BorderFactory.createLineBorder(new Color(9741240)));
-        chip.setFocusPainted(false);
-        chip.setContentAreaFilled(true);
-        chip.setToolTipText(BrandColorStore.toHex(color));
-        chip.addActionListener(e -> onPick.run());
-        return chip;
+    private static void useVietnameseColorChooser() {
+        UIManager.put("ColorChooser.okText", "CH\u1eccN");
+        UIManager.put("ColorChooser.cancelText", "H\u1ee6Y");
+        UIManager.put("ColorChooser.resetText", "\u0110\u1eb6T L\u1ea0I");
+        UIManager.put("ColorChooser.swatchesName", "B\u1ea3ng m\u00e0u");
+        UIManager.put("ColorChooser.swatchesRecentText", "M\u1edbi d\u00f9ng:");
+        UIManager.put("ColorChooser.hsvName", "HSV");
+        UIManager.put("ColorChooser.hslName", "HSL");
+        UIManager.put("ColorChooser.rgbName", "RGB");
+        UIManager.put("ColorChooser.cmykName", "CMYK");
+        UIManager.put("ColorChooser.previewText", "Xem tr\u01b0\u1edbc");
     }
 
     private JPanel buildCustomerPanel() {
@@ -1452,6 +1491,9 @@ extends JFrame {
             int col = e.getColumn();
             if (col == 4 || col == 5 || col == -1) {
                 SwingUtilities.invokeLater(() -> {
+                    if (this.movingRow) {
+                        return;
+                    }
                     if (this.table.isEditing() && (this.table.getEditingColumn() == 4 || this.table.getEditingColumn() == 5)) {
                         this.refreshTotalsQuiet();
                     } else {
@@ -1460,7 +1502,11 @@ extends JFrame {
                 });
             }
             if (col == 1 || col == 2 || col == -1) {
-                SwingUtilities.invokeLater(this::resizeRows);
+                SwingUtilities.invokeLater(() -> {
+                    if (!this.movingRow) {
+                        this.resizeRows();
+                    }
+                });
             }
             if (this.hidingZeroQtyProducts && (col == 4 || col == 5 || col == -1)) {
                 SwingUtilities.invokeLater(this::applyProductFilter);
@@ -1528,9 +1574,127 @@ extends JFrame {
             this.radioNorth.setSelected(!this.southPrices);
             return;
         }
+        int[] leavingScreen = this.captureVisiblePrices();
         this.southPrices = toSouth;
+        System.arraycopy(leavingScreen, 0, this.hiddenPrices, 0, ROW_COUNT);
         this.applyRegionPricesOnly();
         this.refreshTotals();
+    }
+
+    private int[] captureVisiblePrices() {
+        int[] prices = new int[ROW_COUNT];
+        int i = 0;
+        while (i < ROW_COUNT) {
+            prices[i] = (int)NumberUtil.parseAmount(String.valueOf(this.tableModel.getValueAt(i, 5)));
+            ++i;
+        }
+        return prices;
+    }
+
+    private void moveSelectedRow(int direction) {
+        int view = this.table.getSelectedRow();
+        if (view < 0) {
+            return;
+        }
+        int from = this.table.convertRowIndexToModel(view);
+        this.moveProductRow(from, from + direction);
+    }
+
+    /** Đổi chỗ một dòng. Giá miền đang ẩn đi cùng dòng đó. */
+    private void moveProductRow(int from, int to) {
+        if (from == to || from < 0 || to < 0 || from >= ROW_COUNT || to >= ROW_COUNT) {
+            return;
+        }
+        if (this.table.isEditing() && !this.table.getCellEditor().stopCellEditing()) {
+            return;
+        }
+        JViewport vp = this.tableScroll.getViewport();
+        Point saved = new Point(vp.getViewPosition());
+        this.movingRow = true;
+        try {
+            this.tableModel.moveRow(from, to);
+            int hidden = this.hiddenPrices[from];
+            if (from < to) {
+                System.arraycopy(this.hiddenPrices, from + 1, this.hiddenPrices, from, to - from);
+            } else {
+                System.arraycopy(this.hiddenPrices, to, this.hiddenPrices, to + 1, from - to);
+            }
+            this.hiddenPrices[to] = hidden;
+            int view = this.table.convertRowIndexToView(to);
+            if (view >= 0) {
+                this.table.setRowSelectionInterval(view, view);
+            }
+            this.resizeRows();
+            this.refreshTotals();
+            this.syncDetailFromSelection();
+            this.restoreProductScroll(saved, view);
+        }
+        finally {
+            SwingUtilities.invokeLater(() -> {
+                this.movingRow = false;
+            });
+        }
+    }
+
+    /** Giữ nguyên đoạn bảng đang xem. Chỉ nhích nếu dòng vừa chuyển bị khuất. */
+    private void restoreProductScroll(Point saved, int row) {
+        JViewport vp = this.tableScroll.getViewport();
+        int maxY = Math.max(0, this.table.getHeight() - vp.getExtentSize().height);
+        int y = Math.max(0, Math.min(saved.y, maxY));
+        this.wheelProgrammaticScroll = true;
+        try {
+            this.tableScroll.getVerticalScrollBar().setValue(y);
+            vp.setViewPosition(new Point(saved.x, y));
+        }
+        finally {
+            this.wheelProgrammaticScroll = false;
+            this.wheelIgnoreAdjustUntilMs = System.currentTimeMillis() + 200L;
+        }
+        if (row < 0) {
+            return;
+        }
+        Rectangle cell = this.table.getCellRect(row, 0, true);
+        Rectangle vis = vp.getViewRect();
+        if (cell.y < vis.y || cell.y + cell.height > vis.y + vis.height) {
+            this.table.scrollRectToVisible(cell);
+        }
+        this.wheelAnchorValid = false;
+    }
+
+    private void installRowReorder() {
+        this.table.setDropMode(DropMode.INSERT_ROWS);
+        this.table.setTransferHandler(new RowReorderHandler());
+        java.awt.event.MouseAdapter drag = new java.awt.event.MouseAdapter(){
+            private Point press;
+            private boolean armed;
+
+            @Override
+            public void mousePressed(java.awt.event.MouseEvent e) {
+                int col = MainFrame.this.table.columnAtPoint(e.getPoint());
+                int row = MainFrame.this.table.rowAtPoint(e.getPoint());
+                this.armed = col == 0 && row >= 0 && SwingUtilities.isLeftMouseButton(e);
+                this.press = e.getPoint();
+                if (this.armed) {
+                    MainFrame.this.table.setRowSelectionInterval(row, row);
+                }
+            }
+
+            @Override
+            public void mouseDragged(java.awt.event.MouseEvent e) {
+                if (!this.armed || this.press == null || this.press.distance(e.getPoint()) < 6.0) {
+                    return;
+                }
+                this.armed = false;
+                MainFrame.this.table.getTransferHandler().exportAsDrag(MainFrame.this.table, e, TransferHandler.MOVE);
+            }
+
+            @Override
+            public void mouseReleased(java.awt.event.MouseEvent e) {
+                this.armed = false;
+            }
+        };
+        this.table.addMouseListener(drag);
+        this.table.addMouseMotionListener(drag);
     }
 
     /** Chỉ cập nhật cột đơn giá theo vùng; giữ nguyên nội dung / mã / ĐVT trên bảng. */
@@ -1790,48 +1954,36 @@ extends JFrame {
     }
 
     /**
-     * Dòng 2 chỉ khi từ cuối là hãng đã có màu (FASTEP, CHEMTRUE…).
-     * Tên nước có dấu cách, ví dụ VIỆT NAM, giữ một dòng.
+     * Dấu cách giữ một dòng. Enter xuống dòng.
+     * Dấu gạch ngăn cách sẵn trong dữ liệu (K2 – CHEMTRUE) cũng thành hai dòng, không hiện dấu gạch.
      */
     static String normalizeCodeFormat(String raw, Predicate<String> knownBrand) {
-        String brand;
-        String type;
         if (raw == null) {
             return "";
         }
-        Predicate<String> isBrand = knownBrand == null ? name -> false : knownBrand;
         String t = raw.replace("\r\n", "\n").replace('\r', '\n').trim();
         if (t.isEmpty()) {
             return "";
         }
-        if (t.contains("\n")) {
-            String[] parts = t.split("\n", 2);
-            type = parts[0].trim();
-            brand = parts.length > 1 ? parts[1].trim() : "";
-        } else if (t.contains("\u2013") || t.contains("\u2014") || t.contains(" - ")) {
+        if (!t.contains("\n")) {
             String[] parts = t.split("\\s*[\u2013\u2014]\\s*|\\s+-\\s+", 2);
-            type = parts[0].trim();
-            brand = parts.length > 1 ? parts[1].trim() : "";
-        } else {
-            int lastSpace = t.lastIndexOf(32);
-            if (lastSpace > 0 && isBrand.test(t.substring(lastSpace + 1).trim())) {
-                type = t.substring(0, lastSpace).trim();
-                brand = t.substring(lastSpace + 1).trim();
-            } else {
-                type = t;
-                brand = "";
+            if (parts.length == 2 && !parts[0].isBlank() && !parts[1].isBlank()) {
+                t = parts[0].trim() + "\n" + parts[1].trim();
             }
         }
-        type = type.toUpperCase(Locale.ROOT);
-        brand = BrandColorStore.normalize(brand);
-        if (!brand.isEmpty() && !isBrand.test(brand)) {
-            type = (type + " " + brand).trim();
-            brand = "";
+        int breakAt = t.indexOf('\n');
+        if (breakAt < 0) {
+            return t.toUpperCase(Locale.ROOT);
         }
-        if (brand.isEmpty()) {
+        String type = t.substring(0, breakAt).trim().toUpperCase(Locale.ROOT);
+        String line2 = BrandColorStore.normalize(t.substring(breakAt + 1).replace('\n', ' '));
+        if (type.isEmpty()) {
+            return line2;
+        }
+        if (line2.isEmpty()) {
             return type;
         }
-        return type + "\n" + brand;
+        return type + "\n" + line2;
     }
 
     private String formatCode(String raw) {
@@ -1883,35 +2035,69 @@ extends JFrame {
         return set;
     }
 
-    private void completeAll() {
-        try {
-            List<WordExportService.LineItem> rows = this.collectRows();
-            ContractInfo info = this.collectInfo();
-            Set<ExportDoc> types = this.selectedTemplates();
-            int exported = this.wordService.export(this.inputFolder, this.outputFolder, rows, info, types);
+    private void completeAll(JButton button) {
+        if (!button.isEnabled()) {
+            return;
+        }
+        List<WordExportService.LineItem> rows = this.collectRows();
+        ContractInfo info = this.collectInfo();
+        Set<ExportDoc> types = this.selectedTemplates();
+        String label = button.getText();
+        button.setEnabled(false);
+        button.setText("\u0110ANG XU\u1ea4T...");
+        this.setCursor(Cursor.getPredefinedCursor(3));
+        Thread worker = new Thread(() -> {
+            String message = null;
+            String title = "HO\u00c0N TH\u00c0NH";
+            int dialogType = 1;
             try {
-                this.wordService.processCungUngFiles(this.outputFolder);
-            }
-            catch (Exception exception) {
-                // empty catch block
-            }
-            this.wordService.trimTrailingEmptyParagraphs(this.outputFolder);
-            List<ExportDoc> missing = this.wordService.findUnmatchedTypes(this.inputFolder, types);
-            StringBuilder msg = new StringBuilder();
-            msg.append("T\u1ea0O H\u1ee2P \u0110\u1ed2NG TH\u00c0NH C\u00d4NG\n");
-            msg.append("\u0110\u00e3 xu\u1ea5t ").append(exported).append("/").append(types.size()).append(" file.");
-            if (!missing.isEmpty()) {
-                msg.append("\n\nThi\u1ebfu file m\u1eabu trong th\u01b0 m\u1ee5c g\u1ed1c:");
-                for (ExportDoc doc : missing) {
-                    msg.append("\n- ").append(doc.getLabel());
+                List<Path> exportedFiles = this.wordService.export(this.inputFolder, this.outputFolder, rows, info, types);
+                try {
+                    this.wordService.processCungUngFiles(this.outputFolder);
                 }
-                msg.append("\n\nTh\u00eam file .docx c\u00f3 t\u00ean ch\u1ee9a \"B\u00e1o Ph\u00e1t\"\n(vd: 8. B\u00e1o Ph\u00e1t.docx) v\u00e0o th\u01b0 m\u1ee5c g\u1ed1c.");
+                catch (Exception exception) {
+                    // empty catch block
+                }
+                Path tong = this.wordService.writeTongFromTemplate(this.inputFolder, this.outputFolder, rows, info);
+                if (tong == null) {
+                    this.wordService.writeTongHop(this.outputFolder, exportedFiles);
+                }
+                List<ExportDoc> missing = this.wordService.findUnmatchedTypes(this.inputFolder, types);
+                StringBuilder msg = new StringBuilder("\u0110\u00e3 xu\u1ea5t file th\u00e0nh c\u00f4ng.");
+                if (!missing.isEmpty()) {
+                    msg.append("\n\nThi\u1ebfu file m\u1eabu trong th\u01b0 m\u1ee5c g\u1ed1c:");
+                    for (ExportDoc doc : missing) {
+                        msg.append("\n- ").append(doc.getLabel());
+                    }
+                    msg.append("\n\nTh\u00eam file .docx c\u00f3 t\u00ean ch\u1ee9a \"B\u00e1o Ph\u00e1t\"\n(vd: 8. B\u00e1o Ph\u00e1t.docx) v\u00e0o th\u01b0 m\u1ee5c g\u1ed1c.");
+                    dialogType = 2;
+                }
+                message = msg.toString();
             }
-            JOptionPane.showMessageDialog(this, msg.toString(), "HO\u00c0N TH\u00c0NH", missing.isEmpty() ? 1 : 2);
-        }
-        catch (Exception ex) {
-            JOptionPane.showMessageDialog(this, ex.getMessage(), "L\u1ed7i ho\u00e0n th\u00e0nh", 0);
-        }
+            catch (Exception ex) {
+                message = ex.getMessage();
+                if (message == null || message.isBlank()) {
+                    message = "Kh\u00f4ng xu\u1ea5t \u0111\u01b0\u1ee3c file (" + ex.getClass().getSimpleName() + ").";
+                }
+                title = "L\u1ed7i ho\u00e0n th\u00e0nh";
+                dialogType = 0;
+            }
+            String shown = message;
+            String shownTitle = title;
+            int shownType = dialogType;
+            SwingUtilities.invokeLater(() -> {
+                this.setCursor(Cursor.getPredefinedCursor(0));
+                try {
+                    JOptionPane.showMessageDialog(this, shown, shownTitle, shownType);
+                }
+                finally {
+                    button.setText(label);
+                    button.setEnabled(true);
+                }
+            });
+        }, "export-tong");
+        worker.setDaemon(true);
+        worker.start();
     }
 
     private List<WordExportService.LineItem> collectRows() {
@@ -2054,9 +2240,6 @@ extends JFrame {
 
     /** Lưu nội dung + mã + ĐVT + giá Bắc/Nam vào 1 file JSON dùng chung. */
     private Path persistProductData() throws Exception {
-        SavedData existing = this.dataStore.load();
-        List<Integer> oldSouth = existing != null && existing.getPricesSouth() != null ? existing.getPricesSouth() : MainFrame.toList(DEFAULT_SOUTH);
-        List<Integer> oldNorth = existing != null && existing.getPricesNorth() != null ? existing.getPricesNorth() : MainFrame.toList(DEFAULT_NORTH);
         SavedData data = new SavedData();
         ArrayList<Integer> south = new ArrayList<Integer>();
         ArrayList<Integer> north = new ArrayList<Integer>();
@@ -2066,14 +2249,12 @@ extends JFrame {
         int i = 0;
         while (i < ROW_COUNT) {
             int price = (int)NumberUtil.parseAmount(String.valueOf(this.tableModel.getValueAt(i, 5)));
-            int defS = i < DEFAULT_SOUTH.length ? DEFAULT_SOUTH[i] : 0;
-            int defN = i < DEFAULT_NORTH.length ? DEFAULT_NORTH[i] : 0;
             if (this.southPrices) {
                 south.add(price);
-                north.add(i < oldNorth.size() && oldNorth.get(i) != null ? oldNorth.get(i) : defN);
+                north.add(this.hiddenPrices[i]);
             } else {
                 north.add(price);
-                south.add(i < oldSouth.size() && oldSouth.get(i) != null ? oldSouth.get(i) : defS);
+                south.add(this.hiddenPrices[i]);
             }
             content.add(String.valueOf(this.tableModel.getValueAt(i, 1)));
             codes.add(this.formatCode(String.valueOf(this.tableModel.getValueAt(i, 2))));
@@ -2111,6 +2292,17 @@ extends JFrame {
                 this.tableModel.setValueAt(data.getUnit().get(i), i, 3);
             }
             ++i;
+        }
+        List<Integer> hidden = this.southPrices ? data.getPricesNorth() : data.getPricesSouth();
+        int[] hiddenDefault = this.southPrices ? DEFAULT_NORTH : DEFAULT_SOUTH;
+        int h = 0;
+        while (h < ROW_COUNT) {
+            if (hidden != null && h < hidden.size() && hidden.get(h) != null) {
+                this.hiddenPrices[h] = hidden.get(h);
+            } else {
+                this.hiddenPrices[h] = h < hiddenDefault.length ? hiddenDefault[h] : 0;
+            }
+            ++h;
         }
         this.syncDetailFromSelection();
         this.resizeRows();
@@ -2226,28 +2418,73 @@ extends JFrame {
 
             @Override
             public void insertString(DocumentFilter.FilterBypass fb, int offset, String string, AttributeSet attr) throws BadLocationException {
-                if (string == null || !string.chars().allMatch(Character::isDigit)) {
+                String digits = MainFrame.acceptedDigits(string);
+                if (digits.isEmpty()) {
                     return;
                 }
-                if (fb.getDocument().getLength() + string.length() > maxLen) {
+                int room = maxLen - fb.getDocument().getLength();
+                if (room <= 0) {
                     return;
                 }
-                super.insertString(fb, offset, string, attr);
+                if (digits.length() > room) {
+                    digits = digits.substring(0, room);
+                }
+                super.insertString(fb, offset, digits, attr);
             }
 
             @Override
             public void replace(DocumentFilter.FilterBypass fb, int offset, int length, String text, AttributeSet attrs) throws BadLocationException {
-                if (text != null && !text.chars().allMatch(Character::isDigit)) {
+                if (text == null || text.isEmpty()) {
+                    super.replace(fb, offset, length, text, attrs);
                     return;
                 }
-                int newLen = fb.getDocument().getLength() - length + (text == null ? 0 : text.length());
-                if (newLen > maxLen) {
+                String digits = MainFrame.acceptedDigits(text);
+                if (digits.isEmpty()) {
                     return;
                 }
-                super.replace(fb, offset, length, text, attrs);
+                int room = maxLen - (fb.getDocument().getLength() - length);
+                if (room <= 0) {
+                    return;
+                }
+                if (digits.length() > room) {
+                    digits = digits.substring(0, room);
+                }
+                super.replace(fb, offset, length, digits, attrs);
             }
         };
         ((AbstractDocument)field.getDocument()).setDocumentFilter(filter);
+    }
+
+    /**
+     * Gõ 1 phím: chỉ nhận chữ số, dấu cách thì bỏ.
+     * Dán cả chuỗi (nhiều ký tự): bỏ dấu cách ở đầu và ký tự lạ, giữ chữ số.
+     */
+    private static String acceptedDigits(String text) {
+        if (text == null || text.isEmpty()) {
+            return "";
+        }
+        if (text.length() == 1) {
+            char c = text.charAt(0);
+            return c >= '0' && c <= '9' ? text : "";
+        }
+        return MainFrame.digitsOnly(text);
+    }
+
+    /** Bỏ dấu cách và ký tự khác, giữ chữ số. Dán " 0105290641" vẫn vào được. */
+    private static String digitsOnly(String text) {
+        if (text == null || text.isEmpty()) {
+            return "";
+        }
+        StringBuilder digits = new StringBuilder(text.length());
+        int i = 0;
+        while (i < text.length()) {
+            char c = text.charAt(i);
+            if (c >= '0' && c <= '9') {
+                digits.append(c);
+            }
+            ++i;
+        }
+        return digits.toString();
     }
 
     private static void addRepFormat(JTextField ... fields) {
@@ -2529,26 +2766,69 @@ extends JFrame {
     private static final class CodeCellEditor
     extends AbstractCellEditor
     implements TableCellEditor {
-        private final JTextArea area = new JTextArea(2, 8);
+        private final JTextArea area = new JTextArea(1, 8);
         private final Predicate<String> knownBrand;
         private JTable editingTable;
         private int editingRow = -1;
         private int editingColumn = -1;
+        private boolean shaping;
 
         CodeCellEditor(Predicate<String> knownBrand) {
             this.knownBrand = knownBrand == null ? name -> false : knownBrand;
             this.area.setFont(UiTheme.FONT_BOLD.deriveFont(18.0f));
             this.area.setLineWrap(false);
+            this.area.setWrapStyleWord(false);
             this.area.setBorder(BorderFactory.createLineBorder(UiTheme.BTN_TEAL, 2));
-            MainFrame.addUppercaseDoc(this.area);
-            MainFrame.bindEditorTabKeys(this.area, this, () -> this.editingTable, () -> this.editingRow, () -> this.editingColumn);
-            this.area.addKeyListener(new KeyAdapter(){
+            this.area.setToolTipText("D\u1ea5u c\u00e1ch kh\u00f4ng xu\u1ed1ng d\u00f2ng. Enter \u0111\u1ec3 xu\u1ed1ng d\u00f2ng.");
+            ((AbstractDocument)this.area.getDocument()).setDocumentFilter(new DocumentFilter(){
 
                 @Override
-                public void keyPressed(KeyEvent e) {
-                    if (e.getKeyCode() == KeyEvent.VK_ENTER && e.isControlDown()) {
+                public void insertString(DocumentFilter.FilterBypass fb, int offset, String string, AttributeSet attr) throws BadLocationException {
+                    this.replace(fb, offset, 0, string, attr);
+                }
+
+                @Override
+                public void replace(DocumentFilter.FilterBypass fb, int offset, int length, String text, AttributeSet attrs) throws BadLocationException {
+                    String incoming = text == null ? "" : text.toUpperCase(Locale.ROOT).replace("\r\n", "\n").replace('\r', '\n');
+                    String current = fb.getDocument().getText(0, fb.getDocument().getLength());
+                    String kept = current.substring(0, offset) + current.substring(Math.min(current.length(), offset + length));
+                    if (kept.indexOf('\n') >= 0) {
+                        incoming = incoming.replace('\n', ' ');
+                    } else {
+                        incoming = CodeCellEditor.limitToTwoLines(incoming);
+                    }
+                    super.replace(fb, offset, length, incoming, attrs);
+                }
+            });
+            this.area.getDocument().addDocumentListener(new DocumentListener(){
+
+                @Override
+                public void insertUpdate(DocumentEvent e) {
+                    CodeCellEditor.this.onCodeEdited();
+                }
+
+                @Override
+                public void removeUpdate(DocumentEvent e) {
+                    CodeCellEditor.this.onCodeEdited();
+                }
+
+                @Override
+                public void changedUpdate(DocumentEvent e) {
+                    CodeCellEditor.this.onCodeEdited();
+                }
+            });
+            MainFrame.bindEditorTabKeys(this.area, this, () -> this.editingTable, () -> this.editingRow, () -> this.editingColumn);
+            InputMap input = this.area.getInputMap(JComponent.WHEN_FOCUSED);
+            ActionMap actions = this.area.getActionMap();
+            input.put(KeyStroke.getKeyStroke(KeyEvent.VK_ENTER, 0), "code-line");
+            actions.put("code-line", new AbstractAction(){
+
+                @Override
+                public void actionPerformed(ActionEvent e) {
+                    if (CodeCellEditor.this.area.getText().contains("\n")) {
                         CodeCellEditor.this.stopCellEditing();
-                        e.consume();
+                    } else {
+                        CodeCellEditor.this.area.replaceSelection("\n");
                     }
                 }
             });
@@ -2564,9 +2844,50 @@ extends JFrame {
             this.editingTable = tbl;
             this.editingRow = row;
             this.editingColumn = column;
-            this.area.setText(MainFrame.normalizeCodeFormat(value == null ? "" : String.valueOf(value), this.knownBrand));
+            this.shaping = true;
+            try {
+                this.area.setText(MainFrame.normalizeCodeFormat(value == null ? "" : String.valueOf(value), this.knownBrand));
+            }
+            finally {
+                this.shaping = false;
+            }
+            this.fitEditorHeight();
             this.area.selectAll();
             return this.area;
+        }
+
+        /** Giữ tối đa một dấu xuống dòng. Dòng chữ không bị bẻ theo bề rộng ô. */
+        static String limitToTwoLines(String raw) {
+            if (raw == null || raw.isEmpty()) {
+                return "";
+            }
+            String t = raw.replace("\r\n", "\n").replace('\r', '\n');
+            int breakAt = t.indexOf('\n');
+            if (breakAt < 0) {
+                return t;
+            }
+            String line2 = t.substring(breakAt + 1).replace('\n', ' ');
+            return t.substring(0, breakAt) + "\n" + line2;
+        }
+
+        private void onCodeEdited() {
+            if (this.shaping) {
+                return;
+            }
+            this.fitEditorHeight();
+        }
+
+        private void fitEditorHeight() {
+            boolean two = this.area.getText().contains("\n");
+            this.area.setRows(two ? 2 : 1);
+            if (this.editingTable == null || this.editingRow < 0) {
+                return;
+            }
+            FontMetrics fm = this.area.getFontMetrics(this.area.getFont());
+            int h = fm.getHeight() * (two ? 2 : 1) + (two ? 14 : 8);
+            if (this.editingTable.getRowHeight(this.editingRow) < h) {
+                this.editingTable.setRowHeight(this.editingRow, h);
+            }
         }
     }
 
@@ -2603,7 +2924,7 @@ extends JFrame {
             this.setBackground(isSelected ? UiTheme.ROW_SELECTED : Color.WHITE);
             if (!brand.isBlank()) {
                 this.typeLabel.setForeground(Color.BLACK);
-                this.brandLabel.setForeground(MainFrame.this.brandColors.colorFor(brand));
+                this.brandLabel.setForeground(MainFrame.this.brandColors.isKnownBrand(brand) ? MainFrame.this.brandColors.colorFor(brand) : Color.BLACK);
             } else if (MainFrame.this.brandColors.isKnownBrand(type)) {
                 this.typeLabel.setForeground(MainFrame.this.brandColors.colorFor(type));
             } else {
@@ -2717,12 +3038,81 @@ extends JFrame {
             this.data[row][6] = amount == null ? "" : amount;
         }
 
+        void moveRow(int from, int to) {
+            if (from == to || from < 0 || to < 0 || from >= ROW_COUNT || to >= ROW_COUNT) {
+                return;
+            }
+            Object[] moving = this.data[from];
+            if (from < to) {
+                int i = from;
+                while (i < to) {
+                    this.data[i] = this.data[i + 1];
+                    ++i;
+                }
+            } else {
+                int i = from;
+                while (i > to) {
+                    this.data[i] = this.data[i - 1];
+                    --i;
+                }
+            }
+            this.data[to] = moving;
+            int n = Math.min(from, to);
+            int hi = Math.max(from, to);
+            while (n <= hi) {
+                this.data[n][0] = n + 1;
+                ++n;
+            }
+            this.fireTableRowsUpdated(Math.min(from, to), hi);
+        }
+
         void setContentDirect(int row, String content) {
             String v = content == null ? "" : content.replace("\r\n", "\n").replace('\r', '\n');
             if (!String.valueOf(this.data[row][1]).equals(v)) {
                 this.data[row][1] = v;
                 this.fireTableCellUpdated(row, 1);
             }
+        }
+    }
+
+    private final class RowReorderHandler
+    extends TransferHandler {
+        private int fromRow = -1;
+
+        @Override
+        public int getSourceActions(JComponent c) {
+            return TransferHandler.MOVE;
+        }
+
+        @Override
+        protected Transferable createTransferable(JComponent c) {
+            int view = MainFrame.this.table.getSelectedRow();
+            this.fromRow = view < 0 ? -1 : MainFrame.this.table.convertRowIndexToModel(view);
+            return new StringSelection(Integer.toString(this.fromRow));
+        }
+
+        @Override
+        public boolean canImport(TransferHandler.TransferSupport support) {
+            return support.isDrop() && support.getComponent() == MainFrame.this.table;
+        }
+
+        @Override
+        public boolean importData(TransferHandler.TransferSupport support) {
+            if (!this.canImport(support)) {
+                return false;
+            }
+            JTable.DropLocation location = (JTable.DropLocation)support.getDropLocation();
+            int insertAt = location.getRow();
+            int from = this.fromRow;
+            if (from < 0 || insertAt < 0) {
+                return false;
+            }
+            int to = insertAt > from ? insertAt - 1 : insertAt;
+            if (to >= ROW_COUNT) {
+                to = ROW_COUNT - 1;
+            }
+            MainFrame.this.moveProductRow(from, to);
+            return true;
         }
     }
 }

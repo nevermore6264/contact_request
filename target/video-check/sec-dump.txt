@@ -1,0 +1,9 @@
+﻿PHYS 55 STATS 55 SECS 33
+P33 sec=18 secPages=33-34 paras=125 nonempty=83
+P34 sec=18 secPages=33-34 paras=125 nonempty=83
+P35 sec=19 secPages=35-36 paras=105 nonempty=65
+P36 sec=19 secPages=35-36 paras=105 nonempty=65
+P37 sec=20 secPages=37-37 paras=1 nonempty=0
+P38 sec=21 secPages=38-39 paras=105 nonempty=65
+P39 sec=21 secPages=38-39 paras=105 nonempty=65
+P40 sec=22 secPages=40-40 paras=1 nonempty=0

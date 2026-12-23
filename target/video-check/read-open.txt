@@ -1,0 +1,10 @@
+TITLE	page-lens.docx  -  Last saved by user - Word
+DOC	read-open.docx	PAGES	50
+P3	adj=1	paras=2	shown=[1]
+P4	adj=1	paras=2	shown=[2]
+P5	adj=1	paras=2	shown=[3]
+P6	adj=2	paras=1	shown=[]
+P35	adj=1	paras=2	shown=[1]
+P36	adj=1	paras=2	shown=[2]
+P41	adj=1	paras=2	shown=[1]
+P42	adj=2	paras=1	shown=[]
